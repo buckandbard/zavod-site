@@ -1,0 +1,5 @@
+:HL["/zavod-site/_next/static/chunks/3ru5407_mqmsm.css","style"]
+:HL["/zavod-site/_next/static/chunks/03u3nlxzv18ye.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"threads","h":96,"c":"$Q2"}]]
+0:{"b":"siTk4rAVTU_vQ2SUXntEm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
